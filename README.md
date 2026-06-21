@@ -17,17 +17,6 @@ A simple and responsive counter web application built using **HTML**, **CSS**, a
 - CSS3
 - JavaScript (Vanilla JS)
 
-## 📂 Project Structure
-
-```bash
-counting-web/
-│
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
-
 ## 🚀 Getting Started
 
 ### Clone the repository
@@ -66,23 +55,7 @@ Stores the current count and displays it in the **Last Save** section.
 
 ### Reset
 
-Resets the counter back to 0.
-
-## 📸 Screenshot
-
-Add your project screenshot here:
-
-```md
-![Counting Web Screenshot](./assets/screenshot.png)
-```
-
-## 🔮 Future Improvements
-
-- Save history using Local Storage
-- Dark/Light mode toggle
-- Sound effects
-- Keyboard shortcuts
-- Custom increment values
+Resets the last save back to 0.
 
 ## 🤝 Contributing
 
