@@ -2,6 +2,10 @@
 
 A simple and responsive counter web application built using **HTML**, **CSS**, and **JavaScript**. Users can increase the counter value, save the current count, and reset the last save at any time.
 
+## Link Preview
+
+[https://counting-web-daryan.netlify.app/](https://counting-web-daryan.netlify.app/)
+
 ## ✨ Features
 
 - ➕ Increment counter with a single click
