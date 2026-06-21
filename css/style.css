@@ -1,0 +1,180 @@
+/* 
+RESET
+*/
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*  
+VAR
+*/
+
+:root {
+    --color-primary: #009900;
+    --color-secondary: #fff;
+    --color-bg: #000;
+
+    --radius: 12px;
+
+    --transition: 0.3s ease;
+
+    --container-width: 1120px;
+}
+
+@font-face {
+    font-family: 'FontHacker';
+    src: url('../assets/fonts/font2.ttf') format('truetype');
+}
+
+/* 
+BASE
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-primary);
+}
+
+.container {
+    width: min(100% - 2rem, var(--container-width));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    font-family: inherit;
+    color: inherit;
+}
+
+.section {
+    margin: 2rem 5rem;
+}
+
+/* 
+HEADER
+*/
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    font-family: 'FontHacker';
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 45px;
+    padding: 0 5rem;
+    border-bottom: 2px solid var(--color-primary);
+    background-color: var(--color-bg);
+}
+
+.nav-menu {
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-menu li {
+    transition: var(--transition);
+    padding: 5px 10px;
+}
+
+.nav-menu li:hover {
+    transition: var(--transition);
+    transform: translateY(-1px);
+}
+
+.nav-menu li:active {
+    transition: var(--transition);
+    transform: translateY(0px);
+}
+/* MAIN */
+
+.counter {
+    text-align: center;
+    font-family: 'FontHacker';
+    font-size: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.counter h2 {
+    margin-bottom: 10px;
+}
+
+.save-container {
+    margin: 0 5rem;
+}
+
+#save-el {
+    text-align: start;
+}
+
+.counter button {
+    padding: 1rem 3rem;
+    color: inherit;
+    font-family: inherit;
+    font-size: inherit;
+    background-color: var(--color-bg);
+    border: 2px solid var(--color-primary);
+    margin-bottom: 20px;
+    transition: var(--transition);
+    width: 300px;
+}
+
+.counter button:hover {
+    transition: var(--transition);
+    transform: translateY(-4px);
+}
+
+.counter button:active {
+    transform: none;
+}
+
+/* 
+RESPONSIVE
+*/
+
+@media (max-width: 550px) {
+    .section .counter {
+        padding: 1rem;
+        font-size: 2.5rem;
+    }
+
+    .section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .navbar {
+        padding: 0 1rem;
+    }
+
+    .save-container {
+    margin: 0;
+    }
+
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counting Web</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="#" class="logo">daryan.</a>
+        <ul class="nav-menu">
+          <li><a href="#">Main</a></li>
+          <li><a href="#save-el">last Count</a></li>
+          <li><a href="https://github.com/daryanep" target="_blank">More</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="counter">
+          <h1>COUNTER</h1>
+          <h2 id="count-el"></h2>
+          <button onclick="counting()">Count</button>
+          <button onclick="saving()">Save</button>
+          <button onclick="reset()">Reset</button>
+          <div class="save-continer">
+            <h2>Last Save:</h2>
+            <h2 id="save-el"></h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
